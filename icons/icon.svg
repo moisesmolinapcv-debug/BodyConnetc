@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0" r="0.7">
+      <stop offset="0" stop-color="#EB6608" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#EB6608" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cTop"><circle cx="256" cy="179" r="80"/></clipPath>
+    <clipPath id="cBot"><circle cx="256" cy="333" r="80"/></clipPath>
+    <mask id="mTop" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="#FFFFFF"/>
+      <circle cx="206" cy="256" r="92" fill="none" stroke="#000000" stroke-width="64" clip-path="url(#cTop)"/>
+    </mask>
+    <mask id="mBot" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="#FFFFFF"/>
+      <circle cx="306" cy="256" r="92" fill="none" stroke="#000000" stroke-width="64" clip-path="url(#cBot)"/>
+    </mask>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#0A0A0B"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <g transform="translate(256 256) scale(1) translate(-256 -256)">
+    <circle cx="206" cy="256" r="92" fill="none" stroke="#EB6608" stroke-width="44" mask="url(#mBot)"/>
+    <circle cx="306" cy="256" r="92" fill="none" stroke="#F5F5F4" stroke-width="44" mask="url(#mTop)"/>
+  </g>
+</svg>
